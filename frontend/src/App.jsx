@@ -23,7 +23,7 @@ const getImageUrl = (image) => {
   if (image.startsWith("http://") || image.startsWith("https://")) {
     return image;
   }
-
+s
   return `${FRONTEND_URL}/${image.replace(/^\/+/, "")}`;
 };
 const money = (n) => `₹${Number(n).toFixed(0)}`;
